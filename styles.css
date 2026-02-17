@@ -1,0 +1,156 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#111;
+    color:white;
+    font-family:'Montserrat',sans-serif;
+    line-height:1.6;
+}
+
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+h1,h2,h3{
+    font-family:'Oswald',sans-serif;
+    text-transform:uppercase;
+    letter-spacing:1px;
+}
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 0;
+}
+
+.logo-area{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-family:'Oswald';
+    font-size:20px;
+}
+
+.search{
+    height:22px;
+}
+.hero{
+    background:url("img/background.png") center/cover no-repeat;
+    min-height:90vh;
+    display:flex;
+    align-items:center;
+}
+
+.hero-content{
+    max-width:500px;
+}
+
+.hero h1{
+    font-size:50px;
+}
+
+.hero button{
+    margin-top:20px;
+    padding:15px 30px;
+    background:#ff6a00;
+    border:none;
+    color:white;
+    font-weight:600;
+    cursor:pointer;
+}
+.tour{
+    background:#ff6a00;
+    padding:70px 0;
+    text-align:center;
+}
+
+.cards{
+    margin-top:40px;
+    display:grid;
+    gap:25px;
+}
+
+.card{
+    background:#222;
+    padding:15px;
+}
+
+.card img{
+    width:100%;
+    display:block;
+}
+
+
+
+.pricing{
+    padding:70px 0;
+    text-align:center;
+}
+
+.pricing-cards{
+    margin-top:40px;
+    display:grid;
+    gap:25px;
+}
+
+.price{
+    background:#ff6a00;
+    padding:30px;
+}
+
+.price span{
+    display:block;
+    margin-top:15px;
+    background:#222;
+    padding:10px;
+}
+
+footer{
+    background:#ff6a00;
+    padding:20px;
+    text-align:center;
+    font-size:14px;
+}
+
+@media(min-width:481px){
+    .cards,
+    .pricing-cards{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+
+
+
+@media(min-width:769px){
+    .cards,
+    .pricing-cards{
+        grid-template-columns:repeat(3,1fr);
+    }
+
+    .hero h1{
+        font-size:70px;
+    }
+}
+
+
+
+@media(min-width:921px){
+    .hero h1{
+        font-size:80px;
+    }
+}
+
+
+/* 1280px pantallas grandes */
+@media(min-width:1280px){
+    .container{
+        max-width:1400px;
+    }
+}
